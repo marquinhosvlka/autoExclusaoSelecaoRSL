@@ -28,9 +28,9 @@ model = genai.GenerativeModel(
 )
 
 # --- INTERFACE STREAMLIT ---
-st.set_page_config(page_title="Triagem RSL IA - Batch Mode", layout="wide")
+st.set_page_config(page_title="Triagem RSL IA", layout="wide")
 
-st.title("🧪 Triagem Automatizada para RSL (Modo Batch)")
+st.title("🧪 Triagem Automatizada para RSL")
 
 col1, col2 = st.columns(2)
 with col1:
