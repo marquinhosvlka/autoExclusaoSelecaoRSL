@@ -5,7 +5,7 @@ import json
 import time
 
 # --- CONFIGURAÇÃO DA API ---
-API_KEY = "AIzaSyAcn5NlUwpAqslBWoi_25rnP6cbXzSA8e4" 
+API_KEY = "API_KEY_AQUI"  # Substitua pela sua chave de API
 genai.configure(api_key=API_KEY)
 
 # Configuração para resposta em JSON e segurança
